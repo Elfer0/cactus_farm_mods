@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "cactusonanysandface",
+	"version": "${version}",
+	"name": "Cactus On Any Sand Face",
+	"description": "Allows planting cactus on top of sand by right-clicking any face of the sand block.",
+	"authors": [
+		"cano"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.cactusonanysandface.client.CactusOnAnySandFaceClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "cactusonanysandface.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "nosandoncactus",
+	"version": "${version}",
+	"name": "No Sand On Cactus",
+	"description": "Prevents placing sand on top of cactus blocks when toggled on.",
+	"authors": [
+		"cano"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.nosandoncactus.client.NoSandOnCactusClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "nosandoncactus.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
